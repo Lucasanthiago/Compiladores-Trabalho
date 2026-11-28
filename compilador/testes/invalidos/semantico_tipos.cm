@@ -1,0 +1,20 @@
+/* Erros de tipo com vetores, variaveis e funcoes void. */
+int x;
+
+void mostra(int n)
+{
+    output(n);
+}
+
+void main(void)
+{
+    int v[5];
+    int i;
+    v = 3;
+    i = v + 1;
+    x[2] = 1;
+    v[7] = 0;
+    i = mostra(2);
+    if (mostra(1)) i = 0;
+    i = mostra;
+}

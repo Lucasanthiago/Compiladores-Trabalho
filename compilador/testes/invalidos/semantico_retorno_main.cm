@@ -1,0 +1,17 @@
+/* Erros de return e da funcao main. */
+void imprime(int n)
+{
+    output(n);
+    return n;
+}
+
+int quadrado(int n)
+{
+    return;
+}
+
+int main(int argc)
+{
+    imprime(quadrado(3));
+    return 0;
+}

@@ -1,0 +1,16 @@
+Compilando testes/invalidos/lexico_varios.cm
+testes/invalidos/lexico_varios.cm:3:5: erro léxico: número mal formado '12abc'
+    3 | x = 12abc;
+      |     ^~~~~
+testes/invalidos/lexico_varios.cm:4:7: erro léxico: caractere inválido '@'
+    4 | y = x @ 3;
+      |       ^
+testes/invalidos/lexico_varios.cm:5:7: erro léxico: caractere inválido '$'
+    5 | y = x $ 1;
+      |       ^
+testes/invalidos/lexico_varios.cm:6:1: erro léxico: comentário aberto e não fechado
+    6 | /* este comentario e aberto e nunca fechado
+      | ^~
+  [1/4] análise léxica ........ 4 erros
+
+Compilação interrompida: 4 erros léxicos. Nenhum código foi gerado.

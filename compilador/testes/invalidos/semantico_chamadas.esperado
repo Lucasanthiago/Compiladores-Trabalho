@@ -1,0 +1,31 @@
+Compilando testes/invalidos/semantico_chamadas.cm
+  [1/4] análise léxica ........ ok (111 tokens)
+  [2/4] análise sintática ..... ok
+testes/invalidos/semantico_chamadas.cm:16:9: erro semântico: a função 'soma' espera 2 argumentos, mas recebeu 1
+   16 |     i = soma(1);
+      |         ^~~~
+testes/invalidos/semantico_chamadas.cm:2:5: nota: 'soma' foi declarado aqui
+testes/invalidos/semantico_chamadas.cm:17:9: erro semântico: a função 'soma' espera 2 argumentos, mas recebeu 3
+   17 |     i = soma(1, 2, 3);
+      |         ^~~~
+testes/invalidos/semantico_chamadas.cm:2:5: nota: 'soma' foi declarado aqui
+testes/invalidos/semantico_chamadas.cm:18:15: erro semântico: o argumento 1 de 'maior' deve ser um vetor (sem índice)
+   18 |     i = maior(i, 3);
+      |               ^
+testes/invalidos/semantico_chamadas.cm:19:15: erro semântico: o argumento 1 de 'maior' deve ser um vetor (sem índice)
+   19 |     i = maior(dados[0], 3);
+      |               ^~~~~~~~
+testes/invalidos/semantico_chamadas.cm:20:9: erro semântico: função 'dobro' não foi declarada
+   20 |     i = dobro(4);
+      |         ^~~~~
+testes/invalidos/semantico_chamadas.cm:21:5: erro semântico: 'i' não é uma função e não pode ser chamada
+   21 |     i(2);
+      |     ^
+testes/invalidos/semantico_chamadas.cm:14:9: nota: 'i' foi declarado aqui
+testes/invalidos/semantico_chamadas.cm:22:5: erro semântico: a função 'output' espera 1 argumento, mas recebeu 2
+   22 |     output(i, dados);
+      |     ^~~~~~
+nota: 'output' é uma função embutida do C-Minus
+  [3/4] análise semântica ..... 7 erros
+
+Compilação interrompida: 7 erros semânticos. Nenhum código foi gerado.

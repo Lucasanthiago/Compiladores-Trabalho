@@ -1,0 +1,7 @@
+/* Declaracao depois de um comando (nao permitido no C-Minus). */
+void main(void)
+{
+    int x;
+    x = 1;
+    int y;
+}

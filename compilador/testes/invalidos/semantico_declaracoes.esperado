@@ -1,0 +1,22 @@
+Compilando testes/invalidos/semantico_declaracoes.cm
+  [1/4] análise léxica ........ ok (36 tokens)
+  [2/4] análise sintática ..... ok
+testes/invalidos/semantico_declaracoes.cm:3:5: erro semântico: 'total' já foi declarado neste escopo
+    3 | int total;
+      |     ^~~~~
+testes/invalidos/semantico_declaracoes.cm:2:5: nota: 'total' foi declarado aqui
+testes/invalidos/semantico_declaracoes.cm:4:1: erro semântico: variável 'nada' não pode ser do tipo void; só funções podem ser void
+    4 | void nada;
+      | ^~~~~~~~~~
+testes/invalidos/semantico_declaracoes.cm:5:11: erro semântico: o vetor 'lista' precisa ter tamanho maior que zero
+    5 | int lista[0];
+      |           ^
+testes/invalidos/semantico_declaracoes.cm:10:9: erro semântico: variável 'contador' não foi declarada
+   10 |     i = contador + 1;
+      |         ^~~~~~~~
+testes/invalidos/semantico_declaracoes.cm:2:5: aviso: variável 'total' declarada mas nunca usada
+    2 | int total;
+      |     ^~~~~
+  [3/4] análise semântica ..... 4 erros
+
+Compilação interrompida: 4 erros semânticos. Nenhum código foi gerado.
