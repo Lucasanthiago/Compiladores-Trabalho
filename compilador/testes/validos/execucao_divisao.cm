@@ -1,0 +1,7 @@
+/* Erro em tempo de execucao: divisao por zero. */
+void main(void)
+{
+    int a;
+    a = input();
+    output(100 / a);
+}

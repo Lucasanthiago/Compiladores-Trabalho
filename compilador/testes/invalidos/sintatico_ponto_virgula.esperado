@@ -1,0 +1,8 @@
+Compilando testes/invalidos/sintatico_ponto_virgula.cm
+  [1/4] análise léxica ........ ok (9 tokens)
+testes/invalidos/sintatico_ponto_virgula.cm:4:13: erro sintático: falta ';' depois de '1'
+    4 |     return 1
+      |             ^
+  [2/4] análise sintática ..... erro
+
+Compilação interrompida: 1 erro sintático. Nenhum código foi gerado.

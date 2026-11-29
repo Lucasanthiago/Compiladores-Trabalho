@@ -1,0 +1,23 @@
+/* Erros em chamadas de funcao. */
+int soma(int a, int b)
+{
+    return a + b;
+}
+
+int maior(int v[], int n)
+{
+    return v[n - 1];
+}
+
+void main(void)
+{
+    int i;
+    int dados[3];
+    i = soma(1);
+    i = soma(1, 2, 3);
+    i = maior(i, 3);
+    i = maior(dados[0], 3);
+    i = dobro(4);
+    i(2);
+    output(i, dados);
+}

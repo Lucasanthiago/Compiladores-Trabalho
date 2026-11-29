@@ -1,0 +1,28 @@
+Compilando testes/invalidos/semantico_tipos.cm
+  [1/4] análise léxica ........ ok (78 tokens)
+  [2/4] análise sintática ..... ok
+testes/invalidos/semantico_tipos.cm:13:5: erro semântico: não é possível atribuir a um vetor inteiro; use um índice, como v[i] = ...
+   13 |     v = 3;
+      |     ^
+testes/invalidos/semantico_tipos.cm:14:9: erro semântico: vetor 'v' usado sem índice (em operação '+'); use v[i]
+   14 |     i = v + 1;
+      |         ^
+testes/invalidos/semantico_tipos.cm:15:5: erro semântico: 'x' não é um vetor e não pode ser indexado
+   15 |     x[2] = 1;
+      |     ^~~~
+testes/invalidos/semantico_tipos.cm:2:5: nota: 'x' foi declarado aqui
+testes/invalidos/semantico_tipos.cm:16:7: erro semântico: índice 7 fora dos limites do vetor 'v', que tem 5 posições (0 a 4)
+   16 |     v[7] = 0;
+      |       ^
+testes/invalidos/semantico_tipos.cm:17:9: erro semântico: a função 'mostra' é void e não devolve valor (em atribuição)
+   17 |     i = mostra(2);
+      |         ^~~~~~~~~
+testes/invalidos/semantico_tipos.cm:18:9: erro semântico: a função 'mostra' é void e não devolve valor (em condição do if)
+   18 |     if (mostra(1)) i = 0;
+      |         ^~~~~~~~~
+testes/invalidos/semantico_tipos.cm:19:9: erro semântico: 'mostra' é uma função e foi usada como variável; para chamá-la escreva mostra(...)
+   19 |     i = mostra;
+      |         ^~~~~~
+  [3/4] análise semântica ..... 7 erros
+
+Compilação interrompida: 7 erros semânticos. Nenhum código foi gerado.

@@ -1,0 +1,26 @@
+/* Soma recursiva de um vetor local passado por parametro,
+   e Fibonacci recursivo. Imprime 15 e 55. */
+int soma(int v[], int n)
+{
+    if (n == 0) return 0;
+    return v[n - 1] + soma(v, n - 1);
+}
+
+int fib(int n)
+{
+    if (n < 2) return n;
+    return fib(n - 1) + fib(n - 2);
+}
+
+void main(void)
+{
+    int dados[5];
+    int i;
+    i = 0;
+    while (i < 5) {
+        dados[i] = i + 1;
+        i = i + 1;
+    }
+    output(soma(dados, 5));
+    output(fib(10));
+}

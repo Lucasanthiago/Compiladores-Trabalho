@@ -1,0 +1,8 @@
+Compilando testes/invalidos/sintatico_declaracao_fora.cm
+  [1/4] análise léxica ........ ok (17 tokens)
+testes/invalidos/sintatico_declaracao_fora.cm:6:5: erro sintático: declaração fora do lugar: no C-Minus as variáveis locais devem ser declaradas no início do bloco, antes dos comandos
+    6 |     int y;
+      |     ^~~
+  [2/4] análise sintática ..... erro
+
+Compilação interrompida: 1 erro sintático. Nenhum código foi gerado.

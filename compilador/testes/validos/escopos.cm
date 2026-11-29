@@ -1,0 +1,19 @@
+int g;
+void main(void)
+{
+    int x;
+    g = 10;
+    x = 1;
+    {
+        int x;
+        x = 2;
+        output(x);
+        {
+            int g;
+            g = 3;
+            output(g + x);
+        }
+    }
+    output(x);
+    output(g);
+}

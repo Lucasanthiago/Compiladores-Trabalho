@@ -1,0 +1,18 @@
+/* Precedencia, associatividade, atribuicao encadeada e variaveis
+   globais. Nao le nada: imprime 7, 2, 1, 0, 1, 9, 9 e 3. */
+int a;
+int b;
+
+void main(void)
+{
+    int c;
+    output(1 + 2 * 3);
+    output(10 - 4 - 4);
+    output((2 < 3) + (3 > 4));
+    output(5 / 2 - 2);
+    output(5 >= 5);
+    a = b = c = 9;
+    output(a);
+    output(b);
+    output(c / 3);
+}

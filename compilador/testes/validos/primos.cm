@@ -1,0 +1,37 @@
+/* Imprime os numeros primos ate n. Usa vetor local (crivo de
+   Eratostenes), blocos aninhados e todos os operadores relacionais. */
+void crivo(int limite)
+{
+    int marcado[101];
+    int i; int j;
+    i = 0;
+    while (i <= limite) {
+        marcado[i] = 0;
+        i = i + 1;
+    }
+    i = 2;
+    while (i * i <= limite) {
+        if (marcado[i] == 0) {
+            j = i * i;
+            while (j <= limite) {
+                marcado[j] = 1;
+                j = j + i;
+            }
+        }
+        i = i + 1;
+    }
+    i = 2;
+    while (i <= limite) {
+        if (marcado[i] != 1) output(i);
+        i = i + 1;
+    }
+}
+
+void main(void)
+{
+    int n;
+    n = input();
+    if (n > 100) n = 100;
+    if (n >= 2) crivo(n);
+    else output(0);
+}

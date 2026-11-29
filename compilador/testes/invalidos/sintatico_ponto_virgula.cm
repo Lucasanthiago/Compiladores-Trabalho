@@ -1,0 +1,5 @@
+/* Falta ponto e virgula no fim do return. */
+int main(void)
+{
+    return 1
+}

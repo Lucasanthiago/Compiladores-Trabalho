@@ -1,0 +1,6 @@
+/* Parentese aberto e nao fechado. */
+void main(void)
+{
+    int x;
+    x = (1 + 2;
+}

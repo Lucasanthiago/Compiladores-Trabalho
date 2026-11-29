@@ -1,0 +1,8 @@
+Compilando testes/invalidos/sintatico_parenteses.cm
+  [1/4] análise léxica ........ ok (17 tokens)
+testes/invalidos/sintatico_parenteses.cm:5:15: erro sintático: esperava ')' para fechar a expressão, mas encontrou ';'
+    5 |     x = (1 + 2;
+      |               ^
+  [2/4] análise sintática ..... erro
+
+Compilação interrompida: 1 erro sintático. Nenhum código foi gerado.

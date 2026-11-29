@@ -1,0 +1,15 @@
+Compilando testes/invalidos/semantico_retorno_main.cm
+  [1/4] análise léxica ........ ok (45 tokens)
+  [2/4] análise sintática ..... ok
+testes/invalidos/semantico_retorno_main.cm:5:5: erro semântico: a função 'imprime' é void e não pode retornar um valor; use apenas 'return;'
+    5 |     return n;
+      |     ^~~~~~~~~
+testes/invalidos/semantico_retorno_main.cm:10:5: erro semântico: a função 'quadrado' é do tipo int e precisa retornar um valor, como 'return 0;'
+   10 |     return;
+      |     ^~~~~~~
+testes/invalidos/semantico_retorno_main.cm:13:5: erro semântico: a função main não deve ter parâmetros; use main(void)
+   13 | int main(int argc)
+      |     ^~~~
+  [3/4] análise semântica ..... 3 erros
+
+Compilação interrompida: 3 erros semânticos. Nenhum código foi gerado.

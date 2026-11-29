@@ -1,0 +1,11 @@
+/* Erro em tempo de execucao: o indice so e conhecido ao rodar.
+   Le 7, e o vetor tem 5 posicoes. */
+int v[5];
+
+void main(void)
+{
+    int i;
+    i = input();
+    v[i] = 1;
+    output(v[i]);
+}
