@@ -15,7 +15,7 @@ falhas=0
 tmp=$(mktemp -d)
 
 if ! command -v spim > /dev/null 2>&1; then
-    echo "spim nao encontrado: instale com 'sudo apt install spim'"
+    echo "spim nao encontrado: instale com 'brew install spim' (macOS) ou 'sudo apt install spim' (Linux)"
     exit 1
 fi
 
@@ -43,7 +43,7 @@ for fonte in testes/validos/*.cm; do
         continue
     fi
     spim -file "$tmp/$nome.asm" < "testes/validos/$nome.entrada" 2>&1 |
-        sed '1,/^Loaded:/d' > "$tmp/$nome.saida"
+        awk 'mostrar; /^Loaded:/ { mostrar = 1 }' > "$tmp/$nome.saida"
     verificar "$nome" "$tmp/$nome.saida" "testes/validos/$nome.esperado"
 done
 
